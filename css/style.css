@@ -193,6 +193,7 @@ html[lang="pt"] .lang-en { display: none !important; }
 }
 .nav-toggle span {
   display: block;
+  width: 24px;
   height: 2px;
   background: var(--text);
   border-radius: 1px;
@@ -800,6 +801,12 @@ html[lang="pt"] .lang-en { display: none !important; }
   .lightbox-prev { left: 0; }
   .lightbox-next { right: 0; }
   .page-banner { height: 22vh; min-height: 120px; }
+}
+
+@media (max-width: 640px) {
+  .nav-toggle { display: flex !important; }
+  .nav-menu { display: none !important; }
+  .nav-menu.open { display: block !important; }
 }
 
 @media (max-width: 540px) {
